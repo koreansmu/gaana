@@ -93,9 +93,9 @@ def custom_openapi():
     if app.openapi_schema:
         return app.openapi_schema
     openapi_schema = get_openapi(
-            title="GaanaPy",
-            version='0.0',
-            description=" An unofficial Gaana API written in Python. https://github.com/ZingyTomato/GaanaPy",
+            title="GaanaAPI",
+            version='2.0',
+            description=" An unofficial Gaana API written in Python",
             routes=app.routes,
     )
     app.openapi_schema = openapi_schema
